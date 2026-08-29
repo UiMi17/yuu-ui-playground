@@ -4,5 +4,9 @@
 # Roblox Studio lock files
 /*.rbxlx.lock
 /*.rbxl.lock
+.rojo/
+*.rbxl
 
 sourcemap.json
+
+node_modules/
